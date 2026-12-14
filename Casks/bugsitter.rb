@@ -1,6 +1,6 @@
 cask "bugsitter" do
-  version "2.6.1"
-  sha256 "58efcea6595946abb7ca344272ff1646a965b5ec1d93dace3fb4001e34b67854"
+  version "2.6.2"
+  sha256 "bcf8a2f488da0c273fb7ee21455364173426364005aa7ec7814bde0ec91f0759"
 
   url "https://bugsitter.com/download/Bugsitter-#{version}.dmg"
   name "Bugsitter"
