@@ -1,22 +1,22 @@
 class BugsitterCli < Formula
   desc "Bugsitter's command line: plain-English checks of web apps, replayed in a real browser"
   homepage "https://bugsitter.com/"
-  version "2.6.1"
+  version "2.6.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.1/bugsitter-2.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "8df76801f413797307e88a35277099e72bf26edc3dd0eecf156dd47eb48e9d8e"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.2/bugsitter-2.6.2-aarch64-apple-darwin.tar.gz"
+      sha256 "ddcc5169d154bd1550bea774b2d81620e3088d7e31d305bfcad20845f5e13e2d"
     else
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.1/bugsitter-2.6.1-x86_64-apple-darwin.tar.gz"
-      sha256 "5bf25f387c58b8f72042aa5f3103daccc97fd009e652faabc3fafe403662acde"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.2/bugsitter-2.6.2-x86_64-apple-darwin.tar.gz"
+      sha256 "b36e05013dd4796fba274317ee0c2ac81071612df6c74b2737cd16915917cbae"
     end
   else
     if Hardware::CPU.arm?
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.1/bugsitter-2.6.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0930832249560bcda84c3cd7e35bea5baa3d3122138bee4c365b9e5c8a6f8132"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.2/bugsitter-2.6.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fe11cb5999056426b2f4c237fb9e2d3c667915ab495424ce20dc2bbbff60ffdf"
     else
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.1/bugsitter-2.6.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1014fcaf0c79042ac2a8108926ec7bd7129dfbe675b45b7b65e15905c7d43c53"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.2/bugsitter-2.6.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bafbd5cb062c3feb6a8c8ea608dec63445e8a07263e48e6a5a9c6416f205c2fa"
     end
   end
 
