@@ -1,27 +1,28 @@
 class BugsitterCli < Formula
   desc "Bugsitter's command line: plain-English checks of web apps, replayed in a real browser"
   homepage "https://bugsitter.com/"
-  version "2.6.4"
+  version "2.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.4/bugsitter-2.6.4-aarch64-apple-darwin.tar.gz"
-      sha256 "7f48d4a1a3111dc4635a49f8297e254e73594f2d071a22305d5bfe56fb8f0a76"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.7.0/bugsitter-2.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "67cf0e98718e115b45a0b9f14a9e72e3bbd27500ea655c6273a4d9665f66ee5d"
     else
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.4/bugsitter-2.6.4-x86_64-apple-darwin.tar.gz"
-      sha256 "d2716dab4d9daccd6dda2bfa0d38ff951ddd52a6f2a06176975308afccfa0549"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.7.0/bugsitter-2.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4ce9a66de4e6e3a5b204fff2d23c81e887c07919eaf08cf60e0a27bd5b074763"
     end
   else
     if Hardware::CPU.arm?
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.4/bugsitter-2.6.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b2ae09b439c8861f2dcbdfe4d152978f0055717f891f0ca14ad510f871c829e8"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.7.0/bugsitter-2.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "362681610818d58a3180d174e4fd08487f4e1c5f089b9edb109a36d943087b9e"
     else
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.6.4/bugsitter-2.6.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "532a585fc2d1a3e923fb04de0810c0a3e8d74454985b8de97f69c9d7796c36c3"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v2.7.0/bugsitter-2.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0dd6d06faf61edf758b5df6b0004866ea038af527834d276e06fc5aaf76a316b"
     end
   end
 
   def install
     bin.install "bugsitter", "bugsitter-engine", "bugsitter-tui"
+    bin.install "bombadil" if File.exist?("bombadil")
   end
 
   def caveats
