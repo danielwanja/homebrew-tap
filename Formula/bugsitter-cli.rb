@@ -1,22 +1,22 @@
 class BugsitterCli < Formula
   desc "Bugsitter's command line: plain-English checks of web apps, replayed in a real browser"
   homepage "https://bugsitter.com/"
-  version "3.0.0"
+  version "3.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v3.0.0/bugsitter-3.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "94d51febe3271516a3c15fa3b5ef441644e4e0f23661c456e04d465972018d7f"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v3.0.1/bugsitter-3.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "b7bcc70547e01f3328baa96075c826127615707547faa8f413448b143209bdbf"
     else
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v3.0.0/bugsitter-3.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8baa6ed422982bdc859c19667417ab2f7f0179cb6ef5b4b5e908ca5622bbbded"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v3.0.1/bugsitter-3.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "4302e119951dd8ce252e290c1883d37aa57431197a68cfbf085c18d7667e07c9"
     end
   else
     if Hardware::CPU.arm?
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v3.0.0/bugsitter-3.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "eda9f4aaacd56ead8a9a62f827d388d096e652b98518acf42b4f0c8b69415605"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v3.0.1/bugsitter-3.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ca7b57ad309b8669188c1527e9f2355b6d5361ba0dbe9baf5756b638911bd9dc"
     else
-      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v3.0.0/bugsitter-3.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "72d04bb89414370f20f58aee5c3337d999f0fe7843fdb28cbbab162e3593c327"
+      url "https://github.com/danielwanja/bugsitter-releases/releases/download/cli-v3.0.1/bugsitter-3.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1c1b5ae6feff6bacaf9e0537dc1b4d3f0d0f45691842cb8c32798a2fb710cbc3"
     end
   end
 
